@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>情绪价值本地生活 V2｜今晚城市精选</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero" id="top" aria-label="今晚城市精选首屏">
+        <img class="hero-image" src="./assets/photos/night-market.jpg" alt="夜晚真实街区和食物摊位" />
+        <div class="hero-shade"></div>
+        <header class="topbar">
+          <a class="brand-mark" href="#top" aria-label="回到顶部">
+            <span>QX</span>
+            <strong>今晚城市精选</strong>
+          </a>
+          <button class="icon-button" type="button" data-scroll="ticket" aria-label="查看体验卡">票</button>
+        </header>
+        <div class="hero-content">
+          <p class="kicker">LOCAL NIGHT EDITION</p>
+          <h1>
+            <span>今晚，</span>
+            <span>把自己带到</span>
+            <span>一个真实</span>
+            <span>地方。</span>
+          </h1>
+          <p class="hero-copy">
+            不是刷优惠，不是逛货架。只给你三种值得出门的选择：好好吃饭、把压力唱出去、找个房间慢下来。
+          </p>
+          <div class="hero-actions" aria-label="主操作">
+            <button class="primary-action" type="button" data-scroll="tonight">
+              <span>看今晚三选</span>
+              <b>↓</b>
+            </button>
+            <button class="secondary-action" type="button" data-scroll="rules">先看规则</button>
+          </div>
+        </div>
+        <div class="hero-strip" aria-label="首屏可信信息">
+          <span>真实场地照片</span>
+          <span>地址与营业时间</span>
+          <span>取消规则前置</span>
+        </div>
+      </section>
+
+      <nav class="section-tabs" aria-label="页面导航">
+        <button type="button" data-scroll="tonight">今晚</button>
+        <button type="button" data-scroll="detail">详情</button>
+        <button type="button" data-scroll="journal">城市记录</button>
+      </nav>
+
+      <section class="intro-band" aria-label="调研转化规则">
+        <p>全球体验页给出的共同答案：一张好图先打动人，再用评价、位置、时段、取消和客服把犹豫压下去。</p>
+      </section>
+
+      <section class="tonight-section" id="tonight" aria-label="今晚三选">
+        <div class="section-head">
+          <p class="kicker">TONIGHT PICK</p>
+          <h2>少选项，强理由。</h2>
+          <span>主线只保留堂食、唱K、放松；补给类不抢首屏。</span>
+        </div>
+        <div class="experience-grid" id="experienceGrid"></div>
+      </section>
+
+      <section class="detail-section" id="detail" aria-label="体验详情">
+        <div class="detail-photo-wrap">
+          <img id="detailPhoto" src="./assets/photos/cafe-people.jpg" alt="真实消费场地照片" />
+        </div>
+        <div class="detail-panel">
+          <p class="kicker" id="detailCategory">堂食</p>
+          <h2 id="detailTitle">一张舒服的晚餐桌</h2>
+          <p id="detailCopy"></p>
+          <div class="decision-row" id="decisionRow"></div>
+          <div class="trust-list" id="trustList"></div>
+          <div class="detail-actions">
+            <button class="primary-action" type="button" id="createTicket">生成体验卡</button>
+            <button class="secondary-action" type="button" data-scroll="support">问 AI 客服</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="journal-section" id="journal" aria-label="城市记录">
+        <div class="section-head compact">
+          <p class="kicker">CITY JOURNAL</p>
+          <h2>图片要像能走进去的地方。</h2>
+        </div>
+        <div class="photo-journal">
+          <figure>
+            <img src="./assets/photos/dining-room.jpg" alt="暖光餐厅空间" />
+            <figcaption>堂食看灯光、桌距、座位舒服度。</figcaption>
+          </figure>
+          <figure>
+            <img src="./assets/photos/karaoke-sign.jpg" alt="夜晚唱K招牌" />
+            <figcaption>唱K先让用户看到真实入口和夜间氛围。</figcaption>
+          </figure>
+          <figure>
+            <img src="./assets/photos/spa-room.jpg" alt="干净的按摩房间" />
+            <figcaption>放松类先看空间干净度，再看规则。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="ticket-section" id="ticket" aria-label="体验卡">
+        <div class="ticket-copy">
+          <p class="kicker">LOCAL PASS</p>
+          <h2>先生成一张今晚卡。</h2>
+          <p>卡片只保留你选中的场景、时间、到店说明和客服边界。真实预约、支付、库存和商户联系不在本页执行。</p>
+        </div>
+        <div class="ticket-stack" id="ticketStack">
+          <span class="empty-ticket">还没有体验卡。</span>
+        </div>
+      </section>
+
+      <section class="support-section" id="support" aria-label="AI 客服">
+        <div class="section-head compact">
+          <p class="kicker">AI SUPPORT</p>
+          <h2>先把规则说清楚。</h2>
+        </div>
+        <div class="support-grid">
+          <button type="button" data-question="reserve">可以直接预约吗</button>
+          <button type="button" data-question="cancel">取消规则怎么处理</button>
+          <button type="button" data-question="paylater">先用后付怎么表达</button>
+        </div>
+        <p class="support-answer" id="supportAnswer">请选择一个问题。</p>
+      </section>
+
+      <section class="rules-section" id="rules" aria-label="安全边界">
+        <strong>内部 Mock 边界</strong>
+        <p>
+          本页仅做内部 H5 原型和明鉴视觉验收：不接真实商户、真实定位、真实库存、真实订单、真实支付、真实额度、真实授信、真实核销或后台 API。公开或商用前，图片、文案、商户规则和合规表达必须重新复核。
+        </p>
+      </section>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>
